@@ -1,6 +1,6 @@
 # D3：预测下一小时家庭用电（独立仓库）
 
-本仓库是 **Day 3（时间序列）作业的独立仓库**，只包含 D3 内容，不与 Day 1 或其他天混用。
+
 
 - 里程碑：`D3`（见 `submission.json`）
 - 题目来源：`course/zh-CN/day-03-sequences/`
