@@ -1,0 +1,14 @@
+{
+  "milestone": "D3",
+  "team": "待填写：姓名或组名",
+  "members": [
+    "待填写：成员姓名"
+  ],
+  "repository_url": "https://github.com/jiel46003/ai-camp-2026-day3-LuoshengjieU202412723",
+  "run_command": "python analyze.py --check-data; python analyze.py --prepare; python analyze.py",
+  "test_command": "python -m unittest discover -s tests -v",
+  "report": "report.md",
+  "presentation": "presentation.pptx",
+  "presentation_minutes": 3,
+  "student_confirmed_no_secrets": false
+}
